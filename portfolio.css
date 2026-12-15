@@ -747,4 +747,28 @@ a {
     grid-template-columns: 1fr;
   }
 }
+  .project-top {
+    height: 160px;
+    background: none;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.project-top::before,
+.project-top::after {
+    display: none;
+}
+
+.project-top img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-top img {
+    transform: scale(1.05);
+}
 }
