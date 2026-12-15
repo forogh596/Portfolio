@@ -255,34 +255,11 @@ a {
   scroll-margin-top: 120px;
 }
 
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 25px;
-}
-
-.project-card {
-  display: flex;
-  flex-direction: column;
-  background: white;
-  border: 1px solid #e2e8f0;
-  border-radius: 24px;
-  overflow: hidden;
-  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.05);
-  transition: 0.3s ease;
-}
-
-.project-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 18px 35px rgba(37, 99, 235, 0.10);
-  border-color: #bfdbfe;
-}
-
 .project-top {
     height: 160px;
     min-height: 160px;
     max-height: 160px;
-    flex-shrink: 0;
+    flex: 0 0 160px;
     position: relative;
     overflow: hidden;
     background: none;
@@ -293,6 +270,8 @@ a {
     height: 100%;
     object-fit: cover;
     display: block;
+    position: absolute;
+    inset: 0;
 }
 
 .project-content {
@@ -300,19 +279,6 @@ a {
   flex-direction: column;
   flex: 1;
   padding: 24px;
-}
-
-.project-content h4 {
-  font-size: 1.2rem;
-  color: #0f172a;
-  margin-bottom: 12px;
-}
-
-.project-content p {
-  color: #475569;
-  font-size: 0.98rem;
-  margin-bottom: 18px;
-  line-height: 1.8;
 }
 
 .project-tag {
@@ -332,6 +298,9 @@ a {
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
   background: white;
   border: 1px solid #f3d7e6;
   border-radius: 24px;
@@ -344,10 +313,6 @@ a {
   transform: translateY(-6px);
   box-shadow: 0 18px 35px rgba(236, 72, 153, 0.10);
   border-color: #f5b8d5;
-}
-
-.project-content {
-  padding: 24px;
 }
 
 .project-content h4 {
@@ -632,6 +597,7 @@ a {
 
   .skills-grid {
   grid-template-columns: 1fr;
+  }
 }
 
 .project-page {
@@ -726,43 +692,4 @@ a {
   .project-info {
     grid-template-columns: 1fr;
   }
-  .project-card {
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
 }
-
-.project-top {
-    height: 160px !important;
-    min-height: 160px;
-    max-height: 160px;
-    flex: 0 0 160px;
-    position: relative;
-    overflow: hidden;
-    background: none;
-}
-
-.project-top::before,
-.project-top::after {
-    display: none !important;
-}
-
-.project-top img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-.project-content {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    padding: 20px;
-}
-
-.project-btn {
-    margin-top: auto;
-    text-align: center;
-}
-
